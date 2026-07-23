@@ -1,4 +1,4 @@
-# Python Technical Challenges
+# Desafio Técnico em Python
 
 Este repositório reúne as soluções desenvolvidas durante o processo seletivo para o Bootcamp Data Analytics da [WoMakersCode](https://www.womakerscode.org/).
 
