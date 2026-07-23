@@ -1,31 +1,82 @@
-# Desafio Técnico em Python
+# Desafio Técnico em Python | Bootcamp Data Analytics
 
-Este repositório reúne as soluções desenvolvidas durante o processo seletivo para o Bootcamp Data Analytics da [WoMakersCode](https://www.womakerscode.org/).
+Este repositório reúne as soluções desenvolvidas durante o processo seletivo para o **Bootcamp Data Analytics da [WoMakersCode](https://www.womakerscode.org/)**.
 
-## Objetivo
+O objetivo do desafio foi avaliar conhecimentos fundamentais de programação utilizando Python por meio da resolução de problemas envolvendo lógica, estruturas de controle, manipulação de dados e interação com o usuário.
 
-Resolver desafios de programação utilizando Python, demonstrando conhecimentos em lógica, estruturas condicionais, laços de repetição, listas, dicionários e manipulação de strings.
+---
 
-## Tecnologias
+## Conteúdos abordados
+
+Neste notebook foram desenvolvidas soluções para desafios envolvendo:
+
+- Estruturas condicionais (`if`, `elif`, `else`)
+- Estruturas de repetição (`while`)
+- Manipulação de listas
+- Manipulação de dicionários
+- Manipulação de strings
+- Tratamento de exceções (`try`, `except`)
+- Entrada e saída de dados
+- Resolução de problemas utilizando lógica de programação
+
+---
+
+## Tecnologias utilizadas
 
 - Python 3
 - Google Colab
 - Jupyter Notebook
 
-## Conteúdos abordados
+---
 
-- Estruturas condicionais (`if`, `elif`, `else`)
-- Estruturas de repetição (`while`)
-- Listas
-- Dicionários
-- Strings
-- Tratamento de exceções
-- Entrada e saída de dados
+## Estrutura do projeto
 
-## Arquivos
-
-- `python_technical_challenges.ipynb` — notebook com a resolução dos desafios.
+```
+.
+├── python_technical_challenges.ipynb
+└── README.md
+```
 
 ---
 
-Projeto desenvolvido durante minha formação em Análise de Dados.
+## Desafios desenvolvidos
+
+| Desafio | Descrição |
+|----------|-----------|
+| 1 | Controle de acesso utilizando estruturas condicionais |
+| 2 | Conversão de tempo em horas e minutos |
+| 3 | Sistema simples de recomendação baseado nas respostas do usuário |
+| 4 | Cadastro e gerenciamento de artigos científicos utilizando listas e menus |
+| 5 | Exercícios de manipulação de strings |
+
+---
+
+## Aprendizados
+
+Durante este desafio pratiquei:
+
+- resolução de problemas utilizando Python;
+- desenvolvimento de algoritmos;
+- manipulação de estruturas de dados;
+- escrita de código legível;
+- utilização das principais estruturas da linguagem Python.
+
+## Como executar
+
+1. Clone este repositório:
+
+```bash
+git clone https://github.com/rodrigueshelo/desafio-tecnico-bootcamp-python.git
+```
+
+2. Abra o notebook no Google Colab ou Jupyter Notebook.
+
+3. Execute as células na ordem apresentada.
+
+---
+
+## Sobre
+
+Este projeto faz parte do meu portifólio de estudos durante minha transição para a área de dados.
+
+Estou desenvolvendo projetos em **Python, SQL, Excel, Tableau, Power BI e Análise de Dados***, com foco na aplicação prática de conceitos de programação e análise de dados.
